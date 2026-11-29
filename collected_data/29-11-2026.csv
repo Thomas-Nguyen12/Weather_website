@@ -1,0 +1,45 @@
+,29-11-2026
+name,London
+region,"City of London, Greater London"
+country,United Kingdom
+lat,51.5171
+lon,-0.1062
+tz_id,Europe/London
+localtime_epoch,1795982830
+localtime,2026-11-29 20:07
+last_updated_epoch,1795982400
+last_updated,2026-11-29 20:00
+temp_c,8.3
+temp_f,46.9
+is_day,0
+condition,"{'text': 'Partly Cloudy', 'icon': '//cdn.weatherapi.com/weather/64x64/night/116.png', 'code': 1003}"
+wind_mph,6.3
+wind_kph,10.1
+wind_degree,219
+wind_dir,SW
+pressure_mb,1023.0
+pressure_in,30.22
+precip_mm,0.0
+precip_in,0.0
+humidity,90
+cloud,40
+feelslike_c,6.5
+feelslike_f,43.7
+windchill_c,6.5
+windchill_f,43.8
+heatindex_c,8.3
+heatindex_f,46.9
+dewpoint_c,6.7
+dewpoint_f,44.1
+vis_km,10.0
+vis_miles,6.0
+uv,0.0
+gust_mph,16.3
+gust_kph,26.3
+will_it_rain,0
+chance_of_rain,18
+will_it_snow,0
+chance_of_snow,0
+wetbulb_c,7.5
+wetbulb_f,45.5
+air_quality,"{'co': 250.0, 'no2': 50.4, 'o3': 13.0, 'so2': 2.4, 'pm2_5': 10.9, 'pm10': 18.9, 'us-epa-index': 1, 'gb-defra-index': 1}"
