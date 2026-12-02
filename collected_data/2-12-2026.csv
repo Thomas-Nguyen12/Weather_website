@@ -1,0 +1,45 @@
+,2-12-2026
+name,London
+region,"City of London, Greater London"
+country,United Kingdom
+lat,51.5171
+lon,-0.1062
+tz_id,Europe/London
+localtime_epoch,1796207019
+localtime,2026-12-02 10:23
+last_updated_epoch,1796206500
+last_updated,2026-12-02 10:15
+temp_c,13.1
+temp_f,55.6
+is_day,1
+condition,"{'text': 'Light drizzle', 'icon': '//cdn.weatherapi.com/weather/64x64/day/266.png', 'code': 1153}"
+wind_mph,10.7
+wind_kph,17.3
+wind_degree,208
+wind_dir,SSW
+pressure_mb,1021.0
+pressure_in,30.16
+precip_mm,0.29
+precip_in,0.01
+humidity,91
+cloud,100
+feelslike_c,10.5
+feelslike_f,50.9
+windchill_c,11.6
+windchill_f,52.8
+heatindex_c,13.1
+heatindex_f,55.6
+dewpoint_c,11.7
+dewpoint_f,53.0
+vis_km,2.0
+vis_miles,1.0
+uv,0.1
+gust_mph,24.7
+gust_kph,39.7
+will_it_rain,0
+chance_of_rain,57
+will_it_snow,0
+chance_of_snow,0
+wetbulb_c,12.3
+wetbulb_f,54.1
+air_quality,"{'co': 164.0, 'no2': 24.8, 'o3': 51.0, 'so2': 1.4, 'pm2_5': 3.6, 'pm10': 8.3, 'us-epa-index': 1, 'gb-defra-index': 1}"
