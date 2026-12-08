@@ -5,41 +5,41 @@ country,United Kingdom
 lat,51.5171
 lon,-0.1062
 tz_id,Europe/London
-localtime_epoch,1796693615
-localtime,2026-12-08 01:33
-last_updated_epoch,1796692500
-last_updated,2026-12-08 01:15
-temp_c,5.7
-temp_f,42.3
+localtime_epoch,1796771813
+localtime,2026-12-08 23:16
+last_updated_epoch,1796770800
+last_updated,2026-12-08 23:00
+temp_c,9.0
+temp_f,48.1
 is_day,0
-condition,"{'text': 'Overcast', 'icon': '//cdn.weatherapi.com/weather/64x64/night/122.png', 'code': 1009}"
-wind_mph,3.4
-wind_kph,5.4
+condition,"{'text': 'Patchy rain nearby', 'icon': '//cdn.weatherapi.com/weather/64x64/night/176.png', 'code': 1063}"
+wind_mph,6.9
+wind_kph,11.2
 wind_degree,247
 wind_dir,WSW
-pressure_mb,1037.0
-pressure_in,30.63
-precip_mm,0.0
+pressure_mb,1029.0
+pressure_in,30.4
+precip_mm,0.01
 precip_in,0.0
-humidity,87
+humidity,94
 cloud,100
-feelslike_c,4.8
-feelslike_f,40.6
-windchill_c,4.8
-windchill_f,40.6
-heatindex_c,5.7
-heatindex_f,42.3
-dewpoint_c,3.7
-dewpoint_f,38.7
+feelslike_c,7.2
+feelslike_f,45.0
+windchill_c,7.2
+windchill_f,45.0
+heatindex_c,9.0
+heatindex_f,48.1
+dewpoint_c,8.0
+dewpoint_f,46.5
 vis_km,10.0
 vis_miles,6.0
 uv,0.0
-gust_mph,7.8
-gust_kph,12.6
+gust_mph,17.5
+gust_kph,28.2
 will_it_rain,0
-chance_of_rain,28
+chance_of_rain,33
 will_it_snow,0
 chance_of_snow,0
-wetbulb_c,4.8
-wetbulb_f,40.7
-air_quality,"{'co': 283.0, 'no2': 55.7, 'o3': 5.0, 'so2': 2.3, 'pm2_5': 22.4, 'pm10': 25.5, 'us-epa-index': 2, 'gb-defra-index': 2}"
+wetbulb_c,8.5
+wetbulb_f,47.3
+air_quality,"{'co': 194.0, 'no2': 31.7, 'o3': 31.0, 'so2': 2.2, 'pm2_5': 8.7, 'pm10': 10.6, 'us-epa-index': 1, 'gb-defra-index': 1}"
