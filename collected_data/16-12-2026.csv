@@ -1,0 +1,45 @@
+,16-12-2026
+name,London
+region,"City of London, Greater London"
+country,United Kingdom
+lat,51.5171
+lon,-0.1062
+tz_id,Europe/London
+localtime_epoch,1797399728
+localtime,2026-12-16 05:42
+last_updated_epoch,1797399000
+last_updated,2026-12-16 05:30
+temp_c,11.3
+temp_f,52.3
+is_day,0
+condition,"{'text': 'Patchy rain nearby', 'icon': '//cdn.weatherapi.com/weather/64x64/night/176.png', 'code': 1063}"
+wind_mph,12.8
+wind_kph,20.5
+wind_degree,204
+wind_dir,SSW
+pressure_mb,1016.0
+pressure_in,30.0
+precip_mm,0.01
+precip_in,0.0
+humidity,86
+cloud,98
+feelslike_c,8.1
+feelslike_f,46.6
+windchill_c,9.0
+windchill_f,48.1
+heatindex_c,11.3
+heatindex_f,52.3
+dewpoint_c,9.1
+dewpoint_f,48.4
+vis_km,10.0
+vis_miles,6.0
+uv,0.0
+gust_mph,28.0
+gust_kph,45.1
+will_it_rain,0
+chance_of_rain,28
+will_it_snow,0
+chance_of_snow,0
+wetbulb_c,10.1
+wetbulb_f,50.2
+air_quality,"{'co': 133.0, 'no2': 5.7, 'o3': 61.0, 'so2': 0.6000000000000001, 'pm2_5': 4.3, 'pm10': 8.8, 'us-epa-index': 1, 'gb-defra-index': 1}"
