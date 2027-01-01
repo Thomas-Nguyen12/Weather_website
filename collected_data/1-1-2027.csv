@@ -1,0 +1,45 @@
+,1-1-2027
+name,London
+region,"City of London, Greater London"
+country,United Kingdom
+lat,51.5171
+lon,-0.1062
+tz_id,Europe/London
+localtime_epoch,1798832108
+localtime,2027-01-01 19:35
+last_updated_epoch,1798831800
+last_updated,2027-01-01 19:30
+temp_c,2.1
+temp_f,35.8
+is_day,0
+condition,"{'text': 'Clear', 'icon': '//cdn.weatherapi.com/weather/64x64/night/113.png', 'code': 1000}"
+wind_mph,9.6
+wind_kph,15.5
+wind_degree,288
+wind_dir,WNW
+pressure_mb,990.0
+pressure_in,29.23
+precip_mm,0.0
+precip_in,0.0
+humidity,87
+cloud,0
+feelslike_c,-1.9
+feelslike_f,28.6
+windchill_c,-1.7000000000000002
+windchill_f,28.9
+heatindex_c,2.2
+heatindex_f,36.0
+dewpoint_c,-0.2
+dewpoint_f,31.7
+vis_km,10.0
+vis_miles,6.0
+uv,0.0
+gust_mph,23.9
+gust_kph,38.5
+will_it_rain,0
+chance_of_rain,14
+will_it_snow,0
+chance_of_snow,9
+wetbulb_c,1.2
+wetbulb_f,34.2
+air_quality,"{'co': 230.0, 'no2': 39.2, 'o3': 26.0, 'so2': 2.2, 'pm2_5': 8.7, 'pm10': 14.7, 'us-epa-index': 1, 'gb-defra-index': 1}"
